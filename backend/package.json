@@ -1,0 +1,19 @@
+{
+  "name": "url-shortener-backend",
+  "version": "1.0.0",
+  "description": "Backend Lambda para URL Shortener",
+  "main": "handlers/stats.ts",
+  "scripts": {
+    "build": "tsc",
+    "deploy": "npm run build && cd ../terraform/backend && terraform apply"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.500.0",
+    "@aws-sdk/lib-dynamodb": "^3.500.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.130",
+    "typescript": "^5.4.5",
+    "esbuild": "^0.20.0"
+  }
+}
